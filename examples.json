@@ -1,0 +1,28 @@
+{
+  "website-report": {
+    "type": "website-report",
+    "input": {
+      "url": "https://news.ycombinator.com",
+      "format": "markdown",
+      "sections": ["overview", "key-points", "details"]
+    },
+    "async": false
+  },
+  "document-metrics": {
+    "type": "document-metrics",
+    "input": {
+      "filePath": "./tmp/uploads/sample.pdf",
+      "requiredFields": ["company_name", "revenue", "growth_rate", "fiscal_year"],
+      "format": "json"
+    },
+    "async": false
+  },
+  "text-improve": {
+    "type": "text-improve",
+    "input": {
+      "text": "This is a sample text that need improvement. It have grammar error and its not very clear what the main point is. The structure also need work.",
+      "improvements": ["grammar", "clarity", "structure"]
+    },
+    "async": false
+  }
+}
